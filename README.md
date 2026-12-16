@@ -109,7 +109,7 @@ Compiled packages for modems (apk version).
 ### <img src="https://raw.githubusercontent.com/4IceG/Personal_data/master/dooffy_design_icons_EU_flags_United_Kingdom.png" height="24"> To install packages from my github:
 - Execute following commands on your OpenWrt router:
   ```
-  wget https://github.com/4IceG/Modem-extras/raw/main/Modem-extras-apk/*.apk -O /tmp/*.apk
+  wget https://raw.githubusercontent.com/4IceG/Modem-extras-apk/refs/heads/main/myapk/*.apk -O /tmp/*.apk
   apk add --allow-untrusted /tmp/*.apk
   ```
 > [!NOTE]
@@ -131,9 +131,9 @@ Compiled packages for modems (apk version).
    
 #### Method 1.
   ```
-  echo 'https://github.com/4IceG/Modem-extras-apk/raw/refs/heads/main/myapk/packages.adb' >> /etc/apk/repositories.d/customfeeds.list
+  echo 'https://raw.githubusercontent.com/4IceG/Modem-extras-apk/refs/heads/main/myapk/packages.adb' >> /etc/apk/repositories.d/customfeeds.list
 
-  wget https://github.com/4IceG/Modem-extras-apk/raw/refs/heads/main/myapk/IceG-apkpub.pem -O /etc/apk/keys/IceG-apkpub.pem
+  wget https://raw.githubusercontent.com/4IceG/Modem-extras-apk/refs/heads/main/myapk/IceG-apkpub.pem -O /etc/apk/keys/IceG-apkpub.pem
   apk update
 
   # If you want to install a package
@@ -141,7 +141,7 @@ Compiled packages for modems (apk version).
   ```
 #### Method 2.
   ```
-  wget https://github.com/4IceG/Modem-extras-apk/raw/refs/heads/main/myapk/luci-app-3ginfo-lite-1.0.74-r20250106.apk -O /tmp/luci-app-3ginfo-lite.apk
+  wget https://raw.githubusercontent.com/4IceG/Modem-extras-apk/refs/heads/main/myapk/luci-app-3ginfo-lite-1.0.74-r20250106.apk -O /tmp/luci-app-3ginfo-lite.apk
   apk add --allow-untrusted /tmp/luci-app-3ginfo-lite.apk
   ```
 
@@ -156,8 +156,8 @@ Compiled packages for modems (apk version).
 > hasło: brak   
 #### Metoda 1. 
   ```
-  echo 'https://github.com/4IceG/Modem-extras-apk/raw/refs/heads/main/myapk/packages.adb' >> /etc/apk/repositories.d/customfeeds.list
-  wget https://github.com/4IceG/Modem-extras-apk/raw/refs/heads/main/myapk/IceG-apkpub.pem -O /etc/apk/keys/IceG-apkpub.pem
+  echo 'https://raw.githubusercontent.com/4IceG/Modem-extras-apk/refs/heads/main/myapk/packages.adb' >> /etc/apk/repositories.d/customfeeds.list
+  wget https://raw.githubusercontent.com/4IceG/Modem-extras-apk/refs/heads/main/myapk/IceG-apkpub.pem -O /etc/apk/keys/IceG-apkpub.pem
   apk update
 
   # Chcąc zainstalować pakiet
@@ -165,7 +165,7 @@ Compiled packages for modems (apk version).
   ```
 #### Metoda 2.
   ```
-  wget https://github.com/4IceG/Modem-extras-apk/raw/refs/heads/main/myapk/luci-app-3ginfo-lite-1.0.74-r20250106.apk -O /tmp/luci-app-3ginfo-lite.apk
+  wget https://raw.githubusercontent.com/4IceG/Modem-extras-apk/refs/heads/main/myapk/luci-app-3ginfo-lite-1.0.74-r20250106.apk -O /tmp/luci-app-3ginfo-lite.apk
   apk add --allow-untrusted /tmp/luci-app-3ginfo-lite.apk
   ```
 
